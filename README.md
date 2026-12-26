@@ -6,8 +6,8 @@ At [Eventcombo](https://www.eventcombo.com) (US event platform, remote) since Ju
 
 #### Agents
 - Event builder: a multi-step LangGraph agent on Claude that turns a conversation into a complete, published event. Setup went from 20-25 minutes to 3-4.
-- In-dashboard agent: one agent with every Eventcombo AI service as a tool. 8x cheaper per message ($0.0013), accuracy from 89% to 93%, 3.5 s median latency.
-- MCP server and connectors: the server, .NET endpoints and SQL migrations, with OAuth 2.1 (PKCE, client registration, token rotation), bringing Eventcombo into ChatGPT, Claude, Gemini and Microsoft 365 Copilot. Access is account-scoped, with human approval on every change.
+- In-dashboard agent: one agent with every Eventcombo AI service as a tool. 8x cheaper per message (under $0.003), accuracy from 89% to 93%, 3.5 s median latency.
+- MCP server and connectors: a 77-tool server, .NET endpoints and SQL migrations, with OAuth 2.1 (PKCE, client registration, token rotation), bringing Eventcombo into ChatGPT, Claude, Gemini and Microsoft 365 Copilot. Access is account-scoped, and risky changes wait for the user's approval.
 
 #### Help and support
 - In-product help assistant: the RAG pipeline (LlamaIndex, FAISS, BGE-M3) behind it, serving 1,000+ organizers and attendees.
@@ -18,12 +18,12 @@ At [Eventcombo](https://www.eventcombo.com) (US event platform, remote) since Ju
 - Title and description generation, Eventcombo's first production AI feature.
 
 #### Running it
-- Deploys for the AI services went from about 2 days to one click, behind 3,600+ automated tests.
+- Deploys for the AI services went from about 2 days to one click, behind 4,600+ automated tests.
 - Token, cost and latency metrics per service, so model changes are decided on measured numbers.
 
 ### Building at Esportra
 
-- Comms: an in-app agent that runs the platform for players, team captains, organizers, event staff and venue owners. It covers 179 jobs, from hosting a tournament to check-ins, brackets, match times and disputes. Changes are previewed first, and sensitive ones ask twice. In testing before launch.
+- Comms: an in-app agent that runs the platform for players, team captains, organizers, event staff and venue owners. It has 185 tools, from hosting a tournament to check-ins, brackets, match times and disputes. Changes are previewed first, and sensitive ones ask twice. In live evaluation it completed 77 of 83 requests (93%) in a single message, typically in 4.7 seconds.
 - Comms in Claude: the same tools as a Claude connector, on an MCP server with OAuth.
 
 ### How I work
@@ -50,4 +50,4 @@ Agent orchestration and tool-calling loops · MCP servers and OAuth 2.1 authoriz
 
 - CTO (part-time) at [Esportra](https://esportra.com), where Pakistan's esports scene runs its tournaments. I ship features across the platform and own the technical roadmap.
 - Before Eventcombo: Associate Software Engineer at Code District, teaching assistant at FAST-NUCES for Operating Systems and OOP, and freelance ML and full-stack work for international clients.
-- BS Computer Science, FAST-NUCES, 2025.
+- BS Computer Science, FAST-NUCES, 2025. Final year project: fabric defect detection with YOLOv5, graded A+.
