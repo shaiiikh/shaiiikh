@@ -21,6 +21,11 @@ At [Eventcombo](https://www.eventcombo.com) (US event platform, remote) since Ju
 - Deploys for the AI services went from about 2 days to one click, behind 3,600+ automated tests.
 - Token, cost and latency metrics per service, so model changes are decided on measured numbers.
 
+### Building at Esportra
+
+- Comms: an in-app agent that runs the platform for players, team captains, organizers, event staff and venue owners. It covers 179 jobs, from hosting a tournament to check-ins, brackets, match times and disputes. Changes are previewed first, and sensitive ones ask twice. In testing before launch.
+- Comms in Claude: the same tools as a Claude connector, on an MCP server with OAuth.
+
 ### How I work
 
 Prototype, evaluate, then harden for production. Use the smallest model the evals say still holds quality, so cost and latency stay low. Keep guardrails in code: the model proposes, a person confirms.
@@ -44,6 +49,5 @@ Agent orchestration and tool-calling loops · MCP servers and OAuth 2.1 authoriz
 ### Also
 
 - CTO (part-time) at [Esportra](https://esportra.com), where Pakistan's esports scene runs its tournaments. I ship features across the platform and own the technical roadmap.
-- Ambassador at [Paranine](https://paranine.com): developer workshops and onboarding.
 - Before Eventcombo: Associate Software Engineer at Code District, teaching assistant at FAST-NUCES for Operating Systems and OOP, and freelance ML and full-stack work for international clients.
 - BS Computer Science, FAST-NUCES, 2025.
